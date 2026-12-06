@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090b">
+  <title>NIGHTVALE — City Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="city.html">NIGHT<span>VALE</span></a>
+    <nav><a class="active" href="city.html">CITY</a><a href="casino.html">CASINO</a><a href="#directory">DIRECTORY</a></nav>
+    <span class="online"><i></i> CITY ONLINE</span>
+  </header>
+  <main class="page-wrap">
+    <section class="city-hero">
+      <p class="eyebrow">// YOU MADE IT</p>
+      <h1>WELCOME TO<br><span>THE OTHER SIDE.</span></h1>
+      <p class="muted lead">Every street has a story. Every door leads somewhere.<br>Choose where you want to go.</p>
+      <div class="city-meta">
+        <div><small>LOCATION</small><strong>NIGHTVALE, USA</strong></div>
+        <div><small>LOCAL TIME</small><strong id="clock">--:--:--</strong></div>
+        <div><small>CITY STATUS</small><strong class="green">OPERATIONAL</strong></div>
+      </div>
+    </section>
+
+    <section id="directory" class="section-block">
+      <div class="section-heading"><div><p class="eyebrow">// CITY DIRECTORY</p><h2>CHOOSE YOUR <span>DESTINATION</span></h2></div><p class="muted">The city is yours to explore.</p></div>
+      <div class="destination-grid">
+        <a class="destination-card" href="casino.html"><span class="card-index">01 / ENTERTAINMENT</span><div class="destination-icon">♠</div><h3>THE CASINO</h3><p>Step inside the game room. Four casual games, no stakes.</p><b>ENTER ROOM ↗</b></a>
+        <a class="destination-card" href="#market"><span class="card-index">02 / COMMERCE</span><div class="destination-icon">⌕</div><h3>BLACK MARKET</h3><p>A fictional catalogue of roleplay props and collectibles.</p><b>COMING SOON</b></a>
+        <a class="destination-card" href="#events"><span class="card-index">03 / EVENTS</span><div class="destination-icon">✦</div><h3>AFTER HOURS</h3><p>Community event notices and fictional match results.</p><b>COMING SOON</b></a>
+        <a class="destination-card" href="#records"><span class="card-index">04 / ARCHIVE</span><div class="destination-icon">▤</div><h3>CITY RECORDS</h3><p>Rules, notices and information about this roleplay world.</p><b>COMING SOON</b></a>
+      </div>
+    </section>
+    <section id="market" class="notice-panel"><p class="eyebrow">// UNDER CONSTRUCTION</p><h2>THE CITY IS STILL <span>GROWING.</span></h2><p class="muted">More locations and roleplay features will appear here in future updates.</p></section>
+    <footer class="site-footer"><span>NIGHTVALE © 2026</span><span>FICTIONAL ROLEPLAY PROJECT · NOT A REAL SERVICE</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
